@@ -1,0 +1,22 @@
+[
+  {
+    "certification_code": "C001",
+    "certification_name": "유기농"
+  },
+  {
+    "certification_code": "C002",
+    "certification_name": "HACCP"
+  },
+  {
+    "certification_code": "C003",
+    "certification_name": "GAP"
+  },
+  {
+    "certification_code": "C004",
+    "certification_name": "친환경"
+  },
+  {
+    "certification_code": "C005",
+    "certification_name": "무항생제"
+  }
+]

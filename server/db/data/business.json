@@ -1,0 +1,77 @@
+[
+  {
+    "business_code": "B20190716003",
+    "business_name": "미래푸드시스템",
+    "category": "C001"
+  },
+  {
+    "business_code": "B20190410065",
+    "business_name": "가락종합사회복지관",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410008",
+    "business_name": "고등동다목적복지회관",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410009",
+    "business_name": "고려정형외과의원",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410013",
+    "business_name": "구리시종합사회복지관",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410020",
+    "business_name": "구립용산노인전문요양원",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410021",
+    "business_name": "구립용산장애인복지관",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410027",
+    "business_name": "남산실버복지센터",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410028",
+    "business_name": "노블케어스",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410029",
+    "business_name": "노원1종합사회복지관",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410034",
+    "business_name": "동대문노인종합복지관",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410039",
+    "business_name": "두엄자리요양원",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410041",
+    "business_name": "미사튼튼병원",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410043",
+    "business_name": "바로선병원",
+    "category": "C002"
+  },
+  {
+    "business_code": "B20190410044",
+    "business_name": "방병원",
+    "category": "C002"
+  }
+]

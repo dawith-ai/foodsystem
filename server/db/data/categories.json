@@ -1,0 +1,26 @@
+[
+  {
+    "sort_id": "1",
+    "sort_name": "공산품"
+  },
+  {
+    "sort_id": "2",
+    "sort_name": "농산물"
+  },
+  {
+    "sort_id": "3",
+    "sort_name": "수산물"
+  },
+  {
+    "sort_id": "4",
+    "sort_name": "축산물"
+  },
+  {
+    "sort_id": "5",
+    "sort_name": "유제품"
+  },
+  {
+    "sort_id": "6",
+    "sort_name": "냉동식품"
+  }
+]

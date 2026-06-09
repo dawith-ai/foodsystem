@@ -1,0 +1,74 @@
+[
+  {
+    "code": "A001",
+    "code_name": "난류"
+  },
+  {
+    "code": "A002",
+    "code_name": "우유"
+  },
+  {
+    "code": "A003",
+    "code_name": "메밀"
+  },
+  {
+    "code": "A004",
+    "code_name": "땅콩"
+  },
+  {
+    "code": "A005",
+    "code_name": "대두"
+  },
+  {
+    "code": "A006",
+    "code_name": "밀"
+  },
+  {
+    "code": "A007",
+    "code_name": "고등어"
+  },
+  {
+    "code": "A008",
+    "code_name": "게"
+  },
+  {
+    "code": "A009",
+    "code_name": "새우"
+  },
+  {
+    "code": "A010",
+    "code_name": "돼지고기"
+  },
+  {
+    "code": "A011",
+    "code_name": "복숭아"
+  },
+  {
+    "code": "A012",
+    "code_name": "토마토"
+  },
+  {
+    "code": "A013",
+    "code_name": "아황산류"
+  },
+  {
+    "code": "A014",
+    "code_name": "호두"
+  },
+  {
+    "code": "A015",
+    "code_name": "닭고기"
+  },
+  {
+    "code": "A016",
+    "code_name": "쇠고기"
+  },
+  {
+    "code": "A017",
+    "code_name": "오징어"
+  },
+  {
+    "code": "A018",
+    "code_name": "조개류"
+  }
+]

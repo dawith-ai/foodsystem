@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "user_id": "admin",
+    "password": "$2a$10$EnyJa1QyPi8mVZSVz7yon.qR1P/IOvqfIn7ICHEQrecmElyo.9IsC",
+    "user_name": "관리자",
+    "role": "C001",
+    "business_code": ""
+  },
+  {
+    "id": 2,
+    "user_id": "user01",
+    "password": "$2a$10$ORn9q/SoEMVVKlHaffptkO4sfaTPjiGQniOKvOHjxc/9cLLnjmwf6",
+    "user_name": "이미한",
+    "role": "C002",
+    "business_code": "B20190716003"
+  }
+]
