@@ -21,7 +21,7 @@ jobs:
         run: npm ci --ignore-scripts
 
       - name: Check JavaScript syntax
-        run: find server public scripts -type f ( -name '*.js' -o -name '*.mjs' ) -print0 | xargs -0 -r -n1 node --check
+        run: find server public scripts -type f \( -name '*.js' -o -name '*.mjs' \) -print0 | xargs -0 -r -n1 node --check
 
       - name: Start local server and verify read-only routes
         run: |
